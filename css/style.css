@@ -1,0 +1,528 @@
+/* all common css start  */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+a,
+a:hover {
+  text-decoration: none;
+  display: inline-block;
+}
+ul {
+  list-style-type: none;
+}
+.container {
+  width: 1170px;
+  margin: 0 auto;
+}
+.btn {
+  color: #fff;
+  padding: 21px 39px;
+  background: #e5745d;
+  border: 1px solid white;
+  outline: #e5745d 5px solid;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: "Jost", sans-serif;
+}
+/* all common css end  */
+
+/* header css start  */
+#headerpart {
+  width: 100%;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1111;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0px 18px 0px;
+  background: #fff;
+  font-family: "Jost", sans-serif;
+}
+.header ul {
+  display: flex;
+  gap: 48px;
+}
+.header ul li a {
+  color: #00413d;
+  font-size: 18px;
+  transition: all linear 0.3s;
+}
+.header ul li a:hover {
+  color: #e5745d;
+}
+/* header css end  */
+
+/* banner css start  */
+#bannerpart {
+  background: url(../img/banner.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 140px 0px 248px 0px;
+  position: relative;
+}
+.bannertext {
+  font-family: "Vollkorn", serif;
+  color: white;
+  width: 834px;
+  position: relative;
+  z-index: 1;
+}
+.bannertext h1 {
+  font-size: 100px;
+  font-weight: 700;
+}
+.bannertext h1 span {
+  display: block;
+}
+.bannertext p {
+  font-size: 20px;
+  padding: 14px 0px 50px 0px;
+  color: #ffffffb1;
+}
+.bannertext p strong {
+  font-size: 20px;
+  padding: 14px 0px 50px 0px;
+  color: #fff;
+}
+.bannertext p span {
+  display: block;
+}
+#bannerpart img {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+/* banner css end  */
+
+/* service css start  */
+#sectionpart {
+  padding: 220px 0px 120px 0px;
+}
+.servicetext {
+  text-align: center;
+  font-family: "Vollkorn", serif;
+  padding-bottom: 40px;
+}
+.servicetext h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #e5745d;
+}
+.servicetext h2 {
+  font-size: 50px;
+  font-weight: 500;
+  color: #00413d;
+}
+.servicebox {
+  display: flex;
+  gap: 50px;
+}
+.box {
+  background: #fff;
+  padding: 20px;
+  width: 370px;
+  text-align: left;
+  box-shadow: -1px 1px 46px -7px rgba(0, 0, 0, 0.66);
+  -webkit-box-shadow: -1px 1px 46px -7px rgba(0, 0, 0, 0.66);
+  -moz-box-shadow: -1px 1px 46px -7px rgba(0, 0, 0, 0.66);
+  transition: 0.4s linear;
+}
+.box:hover {
+  transform: scale(0.9);
+}
+.box h5 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #00413d;
+  padding: 26px 0px 15px 0px;
+  font-family: "Vollkorn", serif;
+}
+.box i {
+  font-size: 64px;
+  color: #e5745d;
+  padding-top: 50px;
+}
+.box a i {
+  font-size: 30px;
+  color: #e5745d;
+  transition: all linear 0.3s;
+  padding-bottom: 50px;
+}
+.box a i:hover {
+  color: #00413d;
+}
+.box p {
+  font-size: 16px;
+  color: #00413dab;
+  width: 245px;
+  font-family: "Jost", sans-serif;
+}
+/* service css end  */
+
+/* aboutpart css start  */
+.about {
+  display: flex;
+  align-items: center;
+}
+.aboutimg {
+  padding: 0px 30px 0px 30px;
+}
+.abouttext h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #e5745d;
+  font-family: "Jost", sans-serif;
+}
+.abouttext h2 {
+  font-size: 50px;
+  color: #00413d;
+  font-weight: 500;
+  font-family: "Jost", sans-serif;
+}
+.abouttext p {
+  font-size: 16px;
+  color: #00413dab;
+  font-family: "Vollkorn", serif;
+}
+.abouttext p span {
+  display: block;
+  padding-bottom: 50px;
+}
+/* skill  */
+.skillpart {
+  display: flex;
+  justify-content: space-between;
+  font-family: "Vollkorn", serif;
+  align-items: center;
+  padding-top: 80px;
+}
+.skillbox {
+  padding: 0px 30px 0px 30px;
+  width: 270px;
+  background: #fff;
+  align-items: center;
+  text-align: center;
+}
+.skillbox h4 {
+  color: #00413d;
+  font-size: 26px;
+  font-weight: 600;
+  padding: 24px 0px 24px 0px;
+}
+.skill1 {
+  background: url(../img/Frame1.png);
+  width: 167px;
+  height: 167px;
+  position: relative;
+}
+.skill1 h3 {
+  color: #e5745d;
+  font-size: 34px;
+  font-weight: 600;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.skill2 {
+  background: url(../img/Frame2.png);
+  width: 167px;
+  height: 167px;
+  position: relative;
+}
+.skill2 h3 {
+  color: #e5745d;
+  font-size: 34px;
+  font-weight: 600;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.skill3 {
+  background: url(../img/frame3.png);
+  width: 167px;
+  height: 167px;
+  position: relative;
+}
+.skill3 h3 {
+  color: #e5745d;
+  font-size: 34px;
+  font-weight: 600;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.skill4 {
+  background: url(../img/frame4.png);
+  width: 167px;
+  height: 167px;
+  position: relative;
+}
+.skill4 h3 {
+  color: #e5745d;
+  font-size: 34px;
+  font-weight: 600;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/* aboutpart css end  */
+
+/* all common css start  */
+.projecttext h5 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #e5745d;
+  font-family: "Vollkorn", serif;
+}
+.projecttext h4 {
+  font-size: 50px;
+  font-weight: 500;
+  color: #00413d;
+  font-family: "Vollkorn", serif;
+}
+.projectboxs {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+.projectboxtxt {
+  transition: 0.4s linear;
+  box-shadow: 0px 21px 68px -19px rgba(0, 0, 0, 0.39);
+  padding-left: 30px;
+  padding-bottom: 30px;
+}
+.projectboxtxt:hover {
+  transform: scale(0.8);
+}
+.projectboxtxt h5 {
+  font-size: 16px;
+  color: #e5745d;
+  font-weight: 500;
+  font-family: "Vollkorn", serif;
+  padding: 10px 0px;
+}
+.projectboxtxt h4 {
+  font-size: 24px;
+  color: #00413d;
+  font-weight: 500;
+  font-family: "Vollkorn", serif;
+  width: 304px;
+}
+.projectboxtxt p {
+  font-size: 16px;
+  color: #00413d;
+  font-family: "Jost", sans-serif;
+  padding: 10px 0px 24px 0px;
+  width: 289px;
+}
+.projectboxtxt h6 {
+  font-size: 18px;
+  color: #e5745d;
+  font-weight: 500;
+  font-family: "Jost", sans-serif;
+}
+.projectbtn {
+  text-align: center;
+}
+/* all common css end  */
+
+/* work example start  */
+.workheading h4 {
+  font-size: 50px;
+  font-weight: 500;
+  color: #00413d;
+  font-family: "Vollkorn", serif;
+  text-align: center;
+}
+.workheading h5 {
+  font-size: 16px;
+  color: #e5745d;
+  font-weight: 500;
+  font-family: "Vollkorn", serif;
+  padding-top: 120px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+.workmenu ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  font-size: 16px;
+  color: #00413d;
+  font-family: "Vollkorn", serif;
+}
+.workmenu ul li a {
+  font-size: 16px;
+  color: #00413d;
+  font-family: "Vollkorn", serif;
+}
+.worktxtbox {
+  background: #00413d;
+  width: 570px;
+  padding: 20px 0px 20px 20px;
+}
+.worktxtbox h5 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: "Vollkorn", serif;
+}
+.worktxtbox p {
+  color: #ffffff;
+  font-size: 18px;
+  font-family: "Jost", sans-serif;
+}
+.works {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+}
+/* work example end  */
+
+/* all common css start  */
+#reviewpart {
+  background: url(../img/reviewbg.png);
+  padding-bottom: 160px;
+}
+.reviewboxs {
+  display: flex;
+  justify-content: space-between;
+}
+.reviewbox1 {
+  background: url(../img/Review.png);
+  width: 570px;
+  height: 140px;
+  padding: 30px 50px 30px 40px;
+}
+.reviewbox1 p {
+  color: #00413d;
+  font-size: 18px;
+  font-family: "Jost", sans-serif;
+}
+.clientsreview {
+  display: flex;
+  gap: 350px;
+  padding: 20px 60px 0px 20px;
+}
+.client1 {
+  display: flex;
+  gap: 30px;
+}
+.clienttext h5 {
+  color: #000;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: "Vollkorn", serif;
+}
+.clienttext p {
+  color: #00413d;
+  font-size: 16px;
+  font-family: "Vollkorn", serif;
+}
+.clienttext h6 i {
+  color: #ff9f3f;
+  font-size: 10px;
+}
+/* all common css end  */
+
+/* all common css start  */
+#contactformpart {
+  padding: 130px 370px 120px 370px;
+}
+.contactbtn {
+  padding-top: 50px;
+}
+.contactheading h4 {
+  font-size: 50px;
+  font-weight: 500;
+  color: #00413d;
+  font-family: "Vollkorn", serif;
+  text-align: left;
+}
+.contactheading h5 {
+  font-size: 16px;
+  color: #e5745d;
+  font-weight: 500;
+  font-family: "Vollkorn", serif;
+  padding-bottom: 10px;
+  text-align: left;
+}
+.contact {
+  display: flex;
+  gap: 30px;
+}
+.row {
+  display: flex;
+  gap: 35px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 50%;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  outline: none;
+  font-size: 18px;
+  color: 00413D;
+}
+
+/* all common css end  */
+#footerpart {
+  background: #00413d;
+  text-align: center;
+  padding: 80px 100px 10px 100px;
+}
+.footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 27px;
+}
+.footer ul li a {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600px;
+  font-family: "Jost", sans-serif;
+  padding-top: 60px;
+  padding-bottom: 50px;
+}
+.copyrighttxt p {
+  color: #ffffff7c;
+  font-size: 18px;
+  font-family: "Jost", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.socialmedia {
+  position: relative;
+  padding: 50px 0px 110px 0px;
+}
+.socialmedia a {
+  height: 60px;
+  width: 60px;
+  background: #e5745d;
+  font-size: 34px;
+  color: #fff;
+  border-radius: 50%;
+}
+.socialmedia a i {
+  position: absolute;
+  top: 28%;
+  transform: translateX(-50%);
+}
